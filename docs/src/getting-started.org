@@ -1,0 +1,16 @@
+#+TITLE: Getting started
+* Install
+Via a sibling checkout on =CL_SOURCE_REGISTRY= or ASDF's =*central-registry*=:
+
+#+begin_src lisp
+(asdf:load-system "cl-cffi-kit")
+#+end_src
+
+* Running the tests
+#+begin_src sh
+sbcl --script run-tests.lisp
+#+end_src
+
+expects a sibling =../cl-weave/= checkout (the test system's only dependency; see =cl-cffi-kit.asd=).
+
+The package depends on [[https://cffi.common-lisp.dev/][CFFI]] and provides cleanup-safe allocation scopes plus common error-code handling. See the [[file:reference/api.org][API reference]] and [[file:reference/conditions.org][Conditions]].

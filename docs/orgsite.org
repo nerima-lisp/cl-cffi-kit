@@ -1,0 +1,12 @@
+#+TITLE: cl-cffi-kit
+#+DESCRIPTION: Common Lisp toolkit for safer, more ergonomic CFFI foreign-function usage
+#+SITE_URL: https://nerima-lisp.github.io/cl-cffi-kit/
+#+REPO_URL: https://github.com/nerima-lisp/cl-cffi-kit
+
+- [[file:src/index.org][Home]]
+- [[file:src/getting-started.org][Getting Started]]
+- Reference
+  - [[file:src/reference/api.org][API]]
+  - [[file:src/reference/conditions.org][Conditions]]
+- Project
+  - [[file:src/project/roadmap.org][Roadmap]]
